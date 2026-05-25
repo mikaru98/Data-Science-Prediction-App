@@ -3,13 +3,12 @@
 ## Repository Outline
 
 ```
-1. README.md                        - Instruksi dan panduan Milestone 2 dari Hacktiv8
-2. description.md                   - Deskripsi singkat proyek ini
-3. eda_modeling.ipynb               - Notebook utama berisi EDA, preprocessing, training, evaluasi model
-4. inference.ipynb                  - Notebook inference untuk mencoba prediksi unseen data
-5. eda_data.csv                     - Dataset yang digunakan untuk EDA dan pemodelan
-6. url.txt.txt                      - File berisi URL terkait proyek yang sudah dibuat
-7. deployment/                      - Folder berisi seluruh file untuk deployment aplikasi
+1. description.md                   - Deskripsi singkat proyek ini
+2. eda_modeling.ipynb               - Notebook utama berisi EDA, preprocessing, training, evaluasi model
+3. inference.ipynb                  - Notebook inference untuk mencoba prediksi unseen data
+4. eda_data.csv                     - Dataset yang digunakan untuk EDA dan pemodelan
+5. url.txt.txt                      - File berisi URL terkait proyek yang sudah dibuat
+6. deployment/                      - Folder berisi seluruh file untuk deployment aplikasi
    ├── Dockerfile                   - Konfigurasi Docker untuk containerisasi aplikasi
    ├── requirements.txt             - Daftar library Python yang dibutuhkan
    └── src/
