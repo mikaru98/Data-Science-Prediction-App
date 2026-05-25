@@ -1,0 +1,3 @@
+URL Dataset: https://www.kaggle.com/datasets/thedevastator/jobs-dataset-from-glassdoor
+URL Hugging Face Deployment: https://huggingface.co/spaces/mrichl/data_science_prediction_salary
+URL Github: https://github.com/FTDS-assignment-bay/p1-ftds-m2-mikaru98-5
